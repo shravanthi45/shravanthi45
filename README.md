@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Shravanthi M</h1>
-<h3 align="center">🎯 Aspiring Data Analyst | 📊 Turning Raw Data into Meaningful Insights | 💼 Data Analyst Intern</h3>
+<h3 align="center">🎯 Aspiring Data Analyst& AI/ML Enginner</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=shravanthi45&label=Profile%20views&color=0e75b6&style=flat" />
@@ -11,7 +11,6 @@
 
 <div align="center">
 
-🔭 Currently working at <b>Blue Planet Info Solutions Pvt Ltd</b> as a 📊 <b>Data Analyst Intern</b><br><br>
 📊 Passionate about <b>Data Analytics, Business Intelligence, and AI-powered Insights</b><br><br>
 💻 Skilled in <b>Excel, SQL, Power BI, Python, and Machine Learning</b> through internships and real-world projects<br><br>
 🚀 Worked on projects involving <b>Screen Time Analysis, Retail Forecasting, Chocolate Sales, and Customer Feedback Intelligence</b><br><br>
