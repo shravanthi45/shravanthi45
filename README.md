@@ -49,7 +49,7 @@
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="https://drive.google.com/file/d/153EyjUbkgisHzWC0T6YkELjvevY6Fo7P/view" target="_blank">
+  <a href="https://drive.google.com/file/d/1YzDUCEeYobQiY7v4MDK2TFFFihqulw8l/view?usp=sharing" target="_blank">
     <img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=google-drive&logoColor=white"/>
   </a>
 </p>
